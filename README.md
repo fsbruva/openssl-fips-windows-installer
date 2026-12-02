@@ -9,7 +9,7 @@ Automated Windows installer for OpenSSL with FIPS 140-3 Provider Module, featuri
 
 ## 🎯 Features
 
-- ✅ **FIPS 140-3 Compliant** - Built with validated FIPS provider module, [Certificate #4985](https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4985)
+- ✅ **FIPS 140-3 Compliant** - Built with validated FIPS provider module, [Certificate #5586](https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5586)
 - ✅ **Cryptographically Verified** - All source code verified against official OpenSSL.org SHA256 hashes
 - ✅ **No Source Modifications** - Pristine sources, ensuring compliance
 - ✅ **SLSA Build Provenance** - Complete supply chain security documentation
@@ -172,15 +172,15 @@ See previous section for installation guidance.
 
 ### Customization
 
-To change OpenSSL version, edit `.github/workflows/build-openssl-fips-wix6.yml`:
-```yaml
+To change OpenSSL version, edit `release.json`:
+```json
 env:
   OPENSSL_VERSION: '3.5.5'        # Update version
   OPENSSL_SHA256: "hash_here"     # Get from openssl.org/source
 ```
 
-To change OpenSSL FIPS Provider version, edit `.github/workflows/build-openssl-fips-wix6.yml`:
-```yaml
+To change OpenSSL FIPS Provider version, edit `release.json`:
+```json
 env:
   FIPS_VERSION: '3.1.2'        # Update version
   FIPS_SHA256: "hash_here"     # Get from openssl.org/source
@@ -314,7 +314,7 @@ See [LICENSE.txt](LICENSE.txt) for details.
 
 ### OpenSSL
 
-This installer distributes OpenSSL 3.5.x and the FIPS Provider Module 3.1.2, both licensed under Apache License 2.0.
+This installer distributes OpenSSL 3.5.x and the FIPS Provider Module 3.5.9, both licensed under Apache License 2.0.
 
 Copyright (c) 1998-2026 The OpenSSL Project
 
