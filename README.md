@@ -172,18 +172,20 @@ See previous section for installation guidance.
 
 ### Customization
 
-To change OpenSSL version, edit `release.json`:
+To change OpenSSL version, edit `release.json`, using hase values from openssl.org/source:
 ```json
-env:
-  OPENSSL_VERSION: '3.5.5'        # Update version
-  OPENSSL_SHA256: "hash_here"     # Get from openssl.org/source
+{
+  "openssl_version": "main version number here, see below for format",
+  "openssl_sha256": "main version hash_here",
+}
 ```
 
 To change OpenSSL FIPS Provider version, edit `release.json`:
 ```json
-env:
-  FIPS_VERSION: '3.1.2'        # Update version
-  FIPS_SHA256: "hash_here"     # Get from openssl.org/source
+{
+  "fips_version": "3.5.9",
+  "fips_sha256": "FIPS version hash_here"
+}
 ```
 
 To modify the installer, edit WiX source files (`Package.wxs`, `Components.wxs`).
